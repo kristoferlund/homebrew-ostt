@@ -1,25 +1,25 @@
 class Ostt < Formula
   desc "Open Speech-to-Text recording tool with real-time volume metering and transcription"
   homepage "https://github.com/kristoferlund/ostt"
-  version "0.0.39"
+  version "0.0.40"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/kristoferlund/ostt/releases/download/v0.0.39/ostt-aarch64-apple-darwin.tar.gz"
-      sha256 "a938deef0b8b55c754267e4262211ba11e3e17499a1c2d6b2f324473d5d75f89"
+      url "https://github.com/kristoferlund/ostt/releases/download/v0.0.40/ostt-aarch64-apple-darwin.tar.gz"
+      sha256 "7ae57658a903d9ac6c164dafc981c8bd62df53ea2a0ca719e5d22c544207a43f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/kristoferlund/ostt/releases/download/v0.0.39/ostt-x86_64-apple-darwin.tar.gz"
-      sha256 "5eb6332038f7effba1efb32a00800385376c2aace9ce926a6a314f8f0c5bfe36"
+      url "https://github.com/kristoferlund/ostt/releases/download/v0.0.40/ostt-x86_64-apple-darwin.tar.gz"
+      sha256 "aa40b7f89c92b42dc919020accbd3e5fb7c535fe39211e831fd4f756b77043bf"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/kristoferlund/ostt/releases/download/v0.0.39/ostt-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1650014989c9da6b37890eed59e96f2622bfdf469549106f59e7c82fb332dfb0"
+      url "https://github.com/kristoferlund/ostt/releases/download/v0.0.40/ostt-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "21a5b06833692794468165d5699bec0bae0b348ca827e261038fe740547d534e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/kristoferlund/ostt/releases/download/v0.0.39/ostt-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ef16401f4fa51aa6003240b76d5bc95f9f4dd043c285de871342864153de196d"
+      url "https://github.com/kristoferlund/ostt/releases/download/v0.0.40/ostt-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d03306a2c33801255dc944c02abf465f531df6c2eb3e3fb7d3bae8a2c9cd9e1a"
     end
   end
   license "MIT"
